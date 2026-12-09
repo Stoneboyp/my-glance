@@ -36,9 +36,8 @@ pages:
               - title: AdguardHome
                 url: ${ADGUARD_URL}
                 icon: si:adguard
-              - title: court-bot-db
-                url: ${COURT-BOT-DB_URL}
-                icon: si:postgresql
+              - title: db
+                url: ${LGO_HEALTH_CHECK_URL}
       - size: full
         widgets:
           - type: server-stats
