@@ -36,7 +36,7 @@ pages:
               - title: AdguardHome
                 url: ${ADGUARD_URL}
                 icon: si:adguard
-              - title: db
+              - title: LGO API
                 url: ${LGO_HEALTH_CHECK_URL}
       - size: full
         widgets:
