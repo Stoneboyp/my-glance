@@ -36,9 +36,6 @@ pages:
               - title: AdguardHome
                 url: ${ADGUARD_URL}
                 icon: si:adguard
-              - title: transmissonConf
-                url: ${TRANSMISSION_URL}
-                icon: si:transmission
               - title: court-bot-db
                 url: ${COURT-BOT-DB_URL}
                 icon: si:postgresql
